@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f2428">
+  <title>Stan 4.01 — X Residences</title>
+  <link rel="preload" as="font" href="assets/fonts/UbuntuSans.ttf" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/styles.css?v=apartment-2">
+  <link rel="stylesheet" href="css/polish.css?v=apartment-2">
+  <link rel="stylesheet" href="css/residence.css?v=apartment-2">
+  <script defer src="js/data.js?v=apartment-2"></script>
+  <script defer src="js/viewer.js?v=apartment-2"></script>
+  <script defer src="js/residence.js?v=apartment-2"></script>
+</head>
+<body class="residence-page">
+  <a class="skip" href="#main">Preskoči na sadržaj</a>
+  <header class="header">
+    <a class="wordmark" href="index.html#top" aria-label="X Residences"><b>X</b><span>Residences</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="residence-nav" aria-label="Otvori meni"><span></span><span></span></button>
+    <nav class="nav" id="residence-nav" aria-label="Glavna navigacija">
+      <a href="index.html#building" data-sr="Zgrada" data-en="The building">Zgrada</a>
+      <a href="index.html#residences" data-sr="Stanovi" data-en="Residences">Stanovi</a>
+      <a href="index.html#availability" data-sr="Dostupnost" data-en="Availability">Dostupnost</a>
+      <a href="index.html#contact" data-sr="Kontakt" data-en="Contact">Kontakt</a>
+    </nav>
+    <div class="head-actions">
+      <button class="language" type="button" aria-label="Switch to English"><span data-lang="sr" aria-current="true">SR</span> | <span data-lang="en">EN</span></button>
+      <a class="button button-small" href="index.html#contact" data-sr="Zainteresovan sam" data-en="Register interest">Zainteresovan sam</a>
+    </div>
+  </header>
+  <main id="main" class="residence-main">
+    <a class="back-link" href="index.html#residences" data-sr="← Nazad na izbor stanova" data-en="← Back to residences">← Nazad na izbor stanova</a>
+    <div class="residence-layout">
+      <section class="residence-info" aria-labelledby="residence-title">
+        <p class="eyebrow" data-sr="X RESIDENCES · IZBOR STANA" data-en="X RESIDENCES · YOUR RESIDENCE">X RESIDENCES · IZBOR STANA</p>
+        <div id="residence-status" class="status"><i></i><span>Dostupan</span></div>
+        <p id="residence-floor" class="residence-floor">SPRAT 4</p>
+        <h1 id="residence-title">Stan 4.01</h1>
+        <p id="residence-type" class="residence-type">Jednosoban stan</p>
+        <p class="residence-summary" data-sr="Pažljivo osmišljen dom sa otvorenim dnevnim prostorom i mirnom zonom za odmor." data-en="A carefully planned home with an open living area and a calm, private sleeping zone.">Pažljivo osmišljen dom sa otvorenim dnevnim prostorom i mirnom zonom za odmor.</p>
+        <dl class="residence-facts">
+          <div><dt data-sr="Unutrašnja površina" data-en="Interior area">Unutrašnja površina</dt><dd id="fact-interior">46 m²</dd></div>
+          <div><dt data-sr="Balkon" data-en="Balcony">Balkon</dt><dd id="fact-balcony">6 m²</dd></div>
+          <div><dt data-sr="Spavaće sobe" data-en="Bedrooms">Spavaće sobe</dt><dd id="fact-bedrooms">1</dd></div>
+          <div><dt data-sr="Kupatila" data-en="Bathrooms">Kupatila</dt><dd id="fact-bathrooms">1</dd></div>
+          <div><dt data-sr="Orijentacija" data-en="Orientation">Orijentacija</dt><dd id="fact-orientation">Ka obali</dd></div>
+          <div><dt data-sr="Pogled" data-en="View">Pogled</dt><dd id="fact-view">More i marina</dd></div>
+        </dl>
+        <p id="residence-price" class="residence-price">Od 640.000 €</p>
+        <a class="button residence-cta" id="residence-cta" href="index.html#contact"><span data-sr="Zatraži informacije" data-en="Request information">Zatraži informacije</span><span aria-hidden="true">↗</span></a>
+        <p class="price-note" data-sr="Cene i dostupnost su informativnog karaktera." data-en="Prices and availability are for illustrative purposes.">Cene i dostupnost su informativnog karaktera.</p>
+      </section>
+      <section class="apartment-visual" aria-label="3D prikaz tlocrta stana">
+        <div class="visual-heading">
+          <div><p class="eyebrow" data-sr="PROSTOR STANA" data-en="RESIDENCE PLAN">PROSTOR STANA</p><h2 data-sr="Istražite raspored" data-en="Explore the layout">Istražite raspored</h2></div>
+          <div class="viewer-actions">
+            <button class="tour-open" type="button" id="tour-open">3D Apartment Tour <span aria-hidden="true">↗</span></button>
+            <button class="view-reset" type="button" id="reset-view" data-sr="Resetuj pogled" data-en="Reset view">Resetuj pogled</button>
+          </div>
+        </div>
+        <div class="apartment-viewer-frame">
+          <div id="apartment-viewer" class="apartment-viewer" aria-label="Interaktivni 3D model stana"></div>
+          <img id="apartment-fallback" class="apartment-fallback" src="assets/img/apartment-floor-plan.jpg" alt="Tlocrt stana sa kuhinjom, kupatilom, ulazom, dnevnom sobom i spavaćom sobom" hidden>
+          <div class="viewer-loading" id="viewer-loading" role="status" data-sr="Učitavanje 3D prikaza…" data-en="Loading 3D view…">Učitavanje 3D prikaza…</div>
+          <div class="viewer-help" data-sr="Prevuci za rotaciju i nagib · Točkić za zumiranje · Desni klik za pomeranje" data-en="Drag to rotate and tilt · Scroll to zoom · Right-drag to pan">Prevuci za rotaciju i nagib · Točkić za zumiranje · Desni klik za pomeranje</div>
+        </div>
+        <p class="plan-disclaimer" data-sr="3D model je približna rekonstrukcija priloženog tlocrta. Površine i dimenzije proveriti prema zvaničnoj dokumentaciji." data-en="The 3D model is an approximate reconstruction of the supplied floor plan. Verify areas and dimensions against official documentation.">3D model je približna rekonstrukcija priloženog tlocrta. Površine i dimenzije proveriti prema zvaničnoj dokumentaciji.</p>
+      </section>
+    </div>
+  </main>
+  <div class="tour-modal" id="tour-modal" hidden aria-hidden="true">
+    <div class="tour-backdrop" data-tour-close></div>
+    <section class="tour-dialog" role="dialog" aria-modal="true" aria-labelledby="tour-title" aria-describedby="tour-instructions" tabindex="-1">
+      <header class="tour-header">
+        <div>
+          <p class="eyebrow" data-sr="X RESIDENCES · VOĐENI PRIKAZ" data-en="X RESIDENCES · GUIDED VIEW">X RESIDENCES · VOĐENI PRIKAZ</p>
+          <h2 id="tour-title">3D Apartment Tour</h2>
+        </div>
+        <button class="tour-close" type="button" id="tour-close" aria-label="Zatvori prikaz" data-sr-aria="Zatvori prikaz" data-en-aria="Close tour">×</button>
+      </header>
+      <p class="tour-instructions" id="tour-instructions" data-sr="Skroluj nagore za kretanje unapred, a nadole za povratak. Veći pokret točkićem pomera video brže. Možeš koristiti i kontrole na snimku." data-en="Scroll up to move forward and down to go back. Larger scroll movements seek faster. You can also use the video controls.">Skroluj nagore za kretanje unapred, a nadole za povratak. Veći pokret točkićem pomera video brže. Možeš koristiti i kontrole na snimku.</p>
+      <div class="tour-video-stage" id="tour-video-stage">
+        <video id="tour-video" src="assets/video/tour_compressed.mp4" controls playsinline preload="metadata" aria-label="3D obilazak stana"></video>
+        <div class="tour-video-message" id="tour-video-message" role="status" hidden></div>
+      </div>
+      <div class="tour-progress-row">
+        <label class="sr-only" for="tour-progress" data-sr="Pozicija obilaska" data-en="Tour position">Pozicija obilaska</label>
+        <input id="tour-progress" type="range" min="0" max="1000" value="0" step="1" aria-label="Pozicija obilaska">
+        <div class="tour-time"><span id="tour-current-time">0:00</span><span aria-hidden="true"> / </span><span id="tour-duration">0:00</span></div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

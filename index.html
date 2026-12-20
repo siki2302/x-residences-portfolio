@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1f2428">
+  <meta name="description" content="X Residences — savremeni dom uz obalu.">
+  <title>X Residences — Savremeni dom uz obalu</title>
+  <script>document.documentElement.classList.add('js-loading');</script>
+  <link rel="preload" as="font" href="assets/fonts/UbuntuSans.ttf" type="font/ttf" crossorigin>
+  <link rel="preload" as="image" href="assets/img/building-final.webp">
+  <link rel="stylesheet" href="css/styles.css?v=polish-6">
+  <link rel="stylesheet" href="css/reveal.css?v=polish-6">
+  <link rel="stylesheet" href="css/polish.css?v=polish-6">
+  <script defer src="js/data.js?v=polish-6"></script>
+  <script defer src="js/main.js?v=polish-6"></script>
+</head>
+<body>
+  <div class="splash" aria-hidden="true">
+    <a class="wordmark splash-wordmark" href="#top"><b>X</b><span>Residences</span></a>
+    <svg class="splash-leaf" viewBox="0 0 120 90" aria-hidden="true"><path d="M13 74C24 24 65 9 107 11 98 51 72 79 27 79M17 76c29-23 52-39 83-60"/><path d="M47 52 40 34m25 3 1-20m4 35 18-5m-42 2-19 5"/></svg>
+    <div class="splash-progress"><span class="splash-bar"></span></div>
+    <span class="splash-percent">0%</span>
+  </div>
+  <a class="skip" href="#main" data-t="skip">Preskoči na sadržaj</a>
+  <header class="header">
+    <a class="wordmark" href="#top" aria-label="X Residences"><b>X</b><span>Residences</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" data-t-aria="menu" aria-label="Otvori meni"><span></span><span></span></button>
+    <nav class="nav" id="primary-nav" data-t-aria="navigation" aria-label="Glavna navigacija">
+      <a href="#building" data-t="navBuilding">Zgrada</a><a href="#residences" data-t="navHomes">Stanovi</a><a href="#availability" data-t="navAvailability">Dostupnost</a><a href="#contact" data-t="navContact">Kontakt</a>
+    </nav>
+    <div class="head-actions"><button class="language" data-t-aria="languageAria" aria-label="Promeni jezik"><span data-lang="sr">SR</span> | <span data-lang="en">EN</span></button><a class="button button-small" href="#contact" data-t="interest">Zainteresovan sam</a></div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-media">
+        <img class="hero-final" src="assets/img/building-final.webp" width="1672" height="941" alt="Pogled na celu zgradu uz mediteransku obalu">
+        <video class="hero-video" muted playsinline aria-hidden="true" tabindex="-1"></video>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow" data-t="heroEyebrow">X RESIDENCES · MEDITERANSKA OBALA</p>
+        <h1 data-t="heroTitle">Savremeni dom uz obalu</h1>
+        <p data-t="heroText">Između mora i marine, savremena arhitektura prati ritam mediteranskog pejzaža. Zelenilo i obližnja brda stvaraju mirno okruženje za svakodnevni život.</p>
+        <div class="hero-buttons"><a class="button" href="#building" data-t="viewBuilding">Pogledaj zgradu</a><a class="button button-outline" href="#contact" data-t="register">Zainteresovan sam</a></div>
+      </div>
+    </section>
+
+    <section class="building-reveal" id="building" aria-labelledby="building-title">
+      <div class="reveal-stage">
+        <div class="reveal-copy">
+          <p class="eyebrow">01 / X RESIDENCES</p>
+          <h2 id="building-title" data-t="revealTitle">Skroluj i otkrij našu zgradu</h2>
+          <p class="reveal-description" data-t="buildingText">Dva krila, četiri sprata stanovanja i pažljivo oblikovane terase povezuju savremeni život sa obalom.</p>
+          <div class="scroll-cue" aria-hidden="true"><span class="scroll-mouse"><i></i></span><span class="scroll-chevron">⌄</span></div>
+        </div>
+        <div class="reveal-media" aria-label="Prikaz zgrade">
+          <div class="reveal-viewer" id="building-viewer" aria-hidden="true"></div>
+          <img class="reveal-photo" src="assets/img/building-1920.webp" width="1254" height="1254" alt="Savremena zgrada sa balkonima i krovnim pergolama uz more, marinu i obalska brda">
+          <div class="reveal-shade" aria-hidden="true"></div>
+          <p class="reveal-hint" data-t="dragRotate">Prevuci za rotaciju</p>
+        </div>
+        <a class="button reveal-cta" href="#residences" data-t="apartments">Pogledaj stanove</a>
+      </div>
+    </section>
+
+    <section class="picker section" id="residences">
+      <div class="picker-heading"><div><div class="section-label">02 / <span data-t="labelHomes">IZBOR STANA</span></div><h2 data-t="choose">Izaberi stan</h2><p data-t="instructions">Izaberite balkon da biste videli detalje stana.</p></div></div>
+      <div class="picker-stage-wrap">
+        <div class="picker-stage">
+          <img src="assets/img/building-1280.webp" width="1254" height="1254" loading="lazy" alt="Izaberite jedan od osam balkona u dve krilne celine">
+          <svg class="hotspots" viewBox="0 0 1254 1254" preserveAspectRatio="xMidYMid slice" data-t-aria="balconies" aria-label="Balkoni za izbor stanova"></svg>
+        </div>
+        <article class="residence-panel" aria-live="polite"></article>
+        <svg class="leader-overlay" aria-hidden="true" preserveAspectRatio="none"></svg>
+      </div>
+    </section>
+    <section class="availability section" id="availability">
+      <div class="center-heading"><div class="section-label">03 / PORTFOLIO</div><h2 data-t="availabilityTitle">Dostupnost stanova</h2><p data-t="availabilityText">Primer portfolija: osam domova u dve celine; cene i dostupnost su ilustrativni.</p></div>
+      <div class="home-grid"></div>
+    </section>
+    <section class="contact section" id="contact">
+      <div class="contact-copy"><div class="section-label">04 / <span data-t="labelContact">KONTAKT</span></div><h2 data-t="contactTitle">Zainteresovani ste?</h2><p data-t="contactText">Naš tim je tu da odgovori na vaša pitanja o projektu i dostupnim stanovima.</p><div class="sales"><strong data-contact="name">N. N.</strong><span data-contact="phone">06* *** ** **</span><span data-contact="email">n.n.@gmail.com</span></div></div>
+      <form novalidate>
+        <label><span data-t="fullName">Ime i prezime</span><input name="name" autocomplete="name" inputmode="text" required></label>
+        <label><span data-t="email">Email adresa</span><input name="email" type="email" autocomplete="email" inputmode="email" required></label>
+        <label><span data-t="phone">Telefon</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+        <label><span data-t="residence">Stan za koji ste zainteresovani</span><select name="residence"></select></label>
+        <label><span data-t="message">Poruka</span><textarea name="message" rows="3"></textarea></label>
+        <label class="consent"><input type="checkbox" name="consent" required><span data-t="consent">Saglasan/saglasna sam da me kontaktirate povodom mog upita.</span></label>
+        <div class="form-error" role="alert"></div><button class="button" type="submit" data-t="send">Pošalji upit</button><div class="form-success" role="status" hidden></div>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-top"><a class="wordmark" href="#top"><b>X</b><span>Residences</span></a><p data-t="footerLine">Promišljeno stanovanje uz mediteransku obalu.</p>
+      <div><h3 data-t="explore">Istražite</h3><a href="#building" data-t="navBuilding">Zgrada</a><a href="#residences" data-t="navHomes">Stanovi</a><a href="#availability" data-t="navAvailability">Dostupnost</a></div>
+      <div><h3 data-t="navContact">Kontakt</h3><span data-contact="email">n.n.@gmail.com</span><span data-contact="phone">06* *** ** **</span></div>
+      <div><h3 data-t="follow">Pratite</h3><span>Instagram · Facebook</span></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> X Residences</span><div><a href="#contact" data-t="privacy">Politika privatnosti (primer)</a><a href="#contact" data-t="terms">Uslovi korišćenja (primer)</a></div><div class="creator"><span data-t="crafted">Sajt izradio Simon Petkovic</span> · <a href="tel:066451219">066451219</a> · <a href="mailto:simonpetkovic@gmail.com">simonpetkovic@gmail.com</a></div></div>
+  </footer>
+</body>
+</html>

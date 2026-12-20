@@ -1,0 +1,97 @@
+.residence-page { min-height: 100vh; background: var(--stone); }
+.residence-main { width: min(100%, 1600px); margin: 0 auto; padding: 116px var(--ref-space) 72px; }
+.back-link { display: inline-flex; margin: 0 0 26px; color: #665f57; font-size: 12px; letter-spacing: .04em; }
+.back-link:hover { color: var(--accent); }
+.residence-layout { display: grid; grid-template-columns: minmax(280px, .78fr) minmax(0, 1.22fr); gap: clamp(34px, 6vw, 88px); align-items: center; }
+.residence-info { max-width: 520px; }
+.residence-info > .eyebrow { margin-bottom: 26px; }
+.residence-info .status { padding: 7px 10px; border: 1px solid var(--line); }
+.residence-info .status.reserved i { background: #e8b85e; }
+.residence-info .status.sold i { background: #c67a70; }
+.residence-floor { margin: 25px 0 3px; color: #70685f; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+.residence-info h1 { max-width: none; margin: 0; font-size: clamp(48px, 6vw, 76px); line-height: .98; letter-spacing: -.055em; }
+.residence-type { margin: 14px 0 8px; color: #766e66; font-size: 17px; }
+.residence-summary { max-width: 410px; margin: 20px 0 24px; color: #625c55; font-size: 14px; }
+.residence-facts { display: grid; grid-template-columns: 1fr 1fr; margin: 0; border-top: 1px solid var(--line); }
+.residence-facts > div { min-height: 70px; display: flex; flex-direction: column; justify-content: center; gap: 3px; border-bottom: 1px solid var(--line); }
+.residence-facts > div:nth-child(odd) { margin-right: 18px; }
+.residence-facts dt { color: #756d64; font-size: 10px; letter-spacing: .04em; }
+.residence-facts dd { margin: 0; font-size: 14px; font-weight: 600; }
+.residence-price { margin: 26px 0 16px; font-size: 25px; font-weight: 600; letter-spacing: -.025em; }
+.residence-cta { min-width: min(100%, 280px); justify-content: space-between; }
+.price-note { margin: 10px 0 0; color: #7f776e; font-size: 10px; }
+.apartment-visual { min-width: 0; padding: clamp(20px, 3vw, 38px); color: #fff; background: linear-gradient(145deg, #272e31, #1c2225); box-shadow: 0 22px 58px rgba(31,36,40,.16); }
+.visual-heading { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin: 0 0 18px; }
+.visual-heading .eyebrow { margin: 0 0 7px; }
+.visual-heading h2 { margin: 0; font-size: clamp(23px, 2.5vw, 32px); font-weight: 400; letter-spacing: -.035em; }
+.viewer-actions { display: flex; flex: 0 0 auto; flex-direction: column; align-items: stretch; gap: 8px; }
+.tour-open { min-height: 42px; display: inline-flex; justify-content: space-between; align-items: center; gap: 18px; padding: 0 14px; border: 1px solid var(--accent); color: var(--ink); background: var(--accent); font-size: 10px; font-weight: 700; letter-spacing: .055em; text-transform: uppercase; cursor: pointer; transition: background .2s, color .2s; }
+.tour-open:hover { background: #ff9257; }
+.tour-open span { font-size: 15px; }
+.view-reset { flex: 0 0 auto; padding: 9px 12px; border: 1px solid rgba(255,255,255,.28); color: #fff; background: transparent; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; }
+.view-reset:hover { border-color: var(--accent); color: #ffb68e; }
+.apartment-viewer-frame { position: relative; height: clamp(420px, 62vh, 680px); min-height: 360px; overflow: hidden; border: 1px solid rgba(255,255,255,.14); background: radial-gradient(ellipse at 48% 44%, #3b4448, #202629 76%); }
+.apartment-viewer { position: absolute; inset: 0; }
+.apartment-viewer canvas { display: block; width: 100%; height: 100%; outline: none; }
+.apartment-fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fff; }
+.viewer-loading { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); color: rgba(255,255,255,.72); font-size: 12px; letter-spacing: .04em; pointer-events: none; }
+.viewer-loading[hidden] { display: none; }
+.viewer-help { position: absolute; right: 14px; bottom: 12px; left: 14px; color: rgba(255,255,255,.76); font-size: 10px; letter-spacing: .025em; text-align: center; text-shadow: 0 1px 8px rgba(0,0,0,.65); pointer-events: none; }
+.plan-disclaimer { max-width: 650px; margin: 14px 0 0; color: rgba(255,255,255,.62); font-size: 10px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; clip-path: inset(50%); }
+body.tour-opened { overflow: hidden; }
+.tour-modal { position: fixed; z-index: 80; inset: 0; display: grid; place-items: center; padding: 24px; }
+.tour-modal[hidden] { display: none; }
+.tour-backdrop { position: absolute; inset: 0; background: rgba(12,16,18,.82); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.tour-dialog { position: relative; z-index: 1; width: min(1080px, 100%); max-height: min(92svh, 980px); overflow-y: auto; padding: clamp(18px, 3vw, 32px); color: #fff; background: #202629; border: 1px solid rgba(255,255,255,.18); box-shadow: 0 28px 100px rgba(0,0,0,.46); outline: none; }
+.tour-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+.tour-header .eyebrow { margin: 0 0 7px; }
+.tour-header h2 { margin: 0; font-size: clamp(24px, 4vw, 38px); font-weight: 400; letter-spacing: -.04em; }
+.tour-close { width: 42px; height: 42px; flex: 0 0 auto; border: 1px solid rgba(255,255,255,.27); color: #fff; background: transparent; font-size: 28px; font-weight: 300; line-height: 1; cursor: pointer; }
+.tour-close:hover { border-color: var(--accent); color: #ffb68e; }
+.tour-instructions { max-width: 760px; margin: 14px 0 18px; color: rgba(255,255,255,.72); font-size: 13px; }
+.tour-video-stage { position: relative; width: 100%; aspect-ratio: 16 / 9; min-height: 220px; overflow: hidden; background: #080a0b; }
+.tour-video-stage video { display: block; width: 100%; height: 100%; object-fit: contain; background: #080a0b; }
+.tour-video-message { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; color: #fff; background: rgba(12,16,18,.9); text-align: center; pointer-events: none; }
+.tour-video-message[hidden] { display: none; }
+.tour-progress-row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 16px; margin-top: 13px; }
+.tour-progress-row input { width: 100%; accent-color: var(--accent); cursor: pointer; }
+.tour-time { min-width: 84px; color: rgba(255,255,255,.76); font-size: 11px; font-variant-numeric: tabular-nums; text-align: right; }
+
+@media (max-width: 960px) {
+  .residence-main { padding-top: 106px; }
+  .residence-layout { grid-template-columns: minmax(250px, .82fr) minmax(0, 1.18fr); gap: 26px; }
+  .residence-info h1 { font-size: clamp(44px, 7vw, 64px); }
+  .apartment-visual { padding: 20px; }
+  .apartment-viewer-frame { height: clamp(360px, 54vh, 560px); }
+}
+@media (max-width: 700px) {
+  .residence-main { padding: 88px 18px 40px; }
+  .back-link { margin-bottom: 18px; }
+  .residence-layout { display: flex; flex-direction: column; align-items: stretch; gap: 34px; }
+  .residence-info { max-width: none; }
+  .residence-info > .eyebrow { margin-bottom: 17px; }
+  .residence-floor { margin-top: 19px; }
+  .residence-info h1 { font-size: clamp(46px, 12vw, 64px); }
+  .residence-summary { margin: 15px 0 18px; }
+  .residence-facts > div { min-height: 62px; }
+  .residence-facts > div:nth-child(odd) { margin-right: 12px; }
+  .residence-price { margin-top: 20px; }
+  .residence-cta { width: 100%; }
+  .apartment-visual { padding: 17px 14px 16px; }
+  .visual-heading { align-items: center; }
+  .visual-heading h2 { font-size: 22px; }
+  .viewer-actions { max-width: 48%; }
+  .tour-open { justify-content: center; gap: 7px; padding: 0 8px; font-size: 9px; }
+  .view-reset { padding: 8px; font-size: 9px; }
+  .apartment-viewer-frame { height: min(118vw, 520px); min-height: 340px; }
+  .viewer-help { font-size: 9px; }
+  .tour-modal { padding: 10px; }
+  .tour-dialog { width: 100%; max-height: 94svh; padding: 16px; }
+  .tour-instructions { margin: 10px 0 14px; font-size: 12px; }
+  .tour-video-stage { aspect-ratio: auto; height: min(58svh, 480px); min-height: 220px; }
+  .tour-progress-row { gap: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .back-link, .view-reset { transition: none; }
+}
