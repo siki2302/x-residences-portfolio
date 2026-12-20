@@ -17,3 +17,8 @@ The page is static and can be hosted on Vercel with this directory as the projec
 ## Credits
 
 Created by Simon Petkovic. Project prices and availability are illustrative.
+
+
+## Deployment
+
+Hosted on Vercel and deployed from the `main` branch of this private repository.
