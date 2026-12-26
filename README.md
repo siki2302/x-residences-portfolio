@@ -21,4 +21,4 @@ Created by Simon Petkovic. Project prices and availability are illustrative.
 
 ## Deployment
 
-Hosted on Vercel and deployed from the `main` branch of this private repository.
+Live site: https://x-residences-portfolio.vercel.app (hosted on Vercel, deployed from the `main` branch).
